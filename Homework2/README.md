@@ -5,7 +5,6 @@
 
 **من IntelliJ IDEA:** `File ▸ Open` واختيار مجلد `Homework2`، ثم تشغيل إعداد **Main** للقائمة التفاعلية، أو إعداد **Main (--demo)** لعرض كل السيناريوهات دفعة واحدة.
 
-**من Eclipse:** `File ▸ New ▸ Java Project`، إلغاء `Use default location`، واختيار مجلد `Homework2`، ثم `Run As ▸ Java Application` على `src/hw2/app/Main.java`.
 
 **من سطر الأوامر** (من داخل المجلد `Homework2`):
 
